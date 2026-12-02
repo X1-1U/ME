@@ -181,7 +181,7 @@
     "output": 247,
     "removed": 0,
     "protected": false,
-    "source_sha256": "7302f792b9a57fe2e0e29a213663e975ba4ccd44f1725e6236b5c3b40abbee5c"
+    "source_sha256": "8d1a975e552d051ac77f78472e31785a8ff08215af6c26bfa2b13057555adbb9"
   },
   "Apple-CN / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/apple-cn.list",
@@ -193,11 +193,11 @@
   },
   "Apple / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/apple.list",
-    "input": 1668,
-    "output": 1666,
+    "input": 1673,
+    "output": 1671,
     "removed": 2,
     "protected": false,
-    "source_sha256": "1dbf7c871045d76e599a120586effafd79cea62a2df58fb2a60c402f0fe25c52"
+    "source_sha256": "3891e31a356a70480ef17b2a0c8d714c5546f9e4033a1a8cc56bcb3ed598ecbf"
   },
   "Apple-Custome / Domain": {
     "source": "https://raw.githubusercontent.com/liandu2024/clash/main/list/Apple.list",
@@ -213,7 +213,7 @@
     "output": 758,
     "removed": 2,
     "protected": false,
-    "source_sha256": "0282a823f8f887bee2fc9dd4afa0dbb8efc9b9fc4817048aad1941dfca6fdd62"
+    "source_sha256": "9a9b222f10a3a1a0ec572ad6b005b46a3414939cb9844729100aa62e8ff86dc6"
   },
   "Crypto / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto.list",
@@ -285,7 +285,7 @@
     "output": 224,
     "removed": 0,
     "protected": false,
-    "source_sha256": "3d791b93bbc96a114bb0283d7723d47cf0751dd42a38e9bb966e0b923cce8ff4"
+    "source_sha256": "5a4f644b98a36cbcbf8082029bb9c176e5b38ceeb19d39501ace132cea0c43bd"
   },
   "HBO / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/hbo.list",
@@ -477,7 +477,7 @@
     "output": 1079,
     "removed": 0,
     "protected": false,
-    "source_sha256": "ea05cf348d1c58f285db4887a03685767058aee6202ade069d8886491f7cddc0"
+    "source_sha256": "3fb4fd29c6c8b9bb88c1d5e427dc205e16184a4f93dd3ec7b7251ebde064e129"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
