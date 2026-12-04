@@ -181,7 +181,7 @@
     "output": 247,
     "removed": 0,
     "protected": false,
-    "source_sha256": "1541354df3b6b11f0295063878c7d5dfd1be437a6d2635f9f366a20dba7bbec2"
+    "source_sha256": "bc426132455344330c977ff13922151e622d2e9fdbf73c5127a0d85f044d1090"
   },
   "Apple-CN / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/apple-cn.list",
@@ -197,7 +197,7 @@
     "output": 1671,
     "removed": 2,
     "protected": false,
-    "source_sha256": "596a68f208e2e0227536fce92b47b6acd753a6fc44885f1873540f7a6b81cb93"
+    "source_sha256": "6a298a49dabbaa4390ae5212cb5297b4bb9dcf76b185ccb0d2919fdf4f41b2dc"
   },
   "Apple-Custome / Domain": {
     "source": "https://raw.githubusercontent.com/liandu2024/clash/main/list/Apple.list",
@@ -213,7 +213,7 @@
     "output": 758,
     "removed": 2,
     "protected": false,
-    "source_sha256": "0d3b4ee79afd9691f1ff44a214256ebc78a09c88f41681276f6281b682b26719"
+    "source_sha256": "b76a301e9e6e141b0dfbd56326acad617394da23a7822c03743ce23a7db201b4"
   },
   "Crypto / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto.list",
@@ -457,11 +457,11 @@
   },
   "China / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/cn.list",
-    "input": 9735,
-    "output": 9735,
+    "input": 5402,
+    "output": 5402,
     "removed": 0,
     "protected": false,
-    "source_sha256": "cca8c16f24296acc2fee56f8b862d1924193bd3f33cdc4eeb14f6b3e077c939d"
+    "source_sha256": "c8c0d7ac806521426e5cd9a8d328b354269768e015e4c3c54af6eddb6da408b0"
   },
   "Youtube / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/youtube.list",
@@ -477,15 +477,15 @@
     "output": 1079,
     "removed": 0,
     "protected": false,
-    "source_sha256": "1390403b03d54f8f89e08af03da0bb4d8d3ce8b54a95ddaa29cc069558d88175"
+    "source_sha256": "392bf4c5ac896126cc2e358b65589717796e8e7c9f526011487988331e6298d8"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
-    "input": 6915,
-    "output": 6915,
+    "input": 6788,
+    "output": 6788,
     "removed": 0,
     "protected": false,
-    "source_sha256": "89111182d4c3cf1f10fbe335dc5583234b0fcf1be7e4003c2b24b3485190f84e"
+    "source_sha256": "2b85e12ffed3773d70dced4960a8ced05b63b06988809965c204b5cd694f9f47"
   },
   "BiliBili / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/bilibili.list",
@@ -493,6 +493,6 @@
     "output": 53,
     "removed": 0,
     "protected": false,
-    "source_sha256": "d1d76d33c08b2bfaea6b1f661c87eeb2064f6ebd7c5dbe8e1f2bb8ab5b4acc98"
+    "source_sha256": "54c34457d8079f70a64c89d17330241adbbb9d3f06c247f053b793e8f679aa57"
   }
 }
