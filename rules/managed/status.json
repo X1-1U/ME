@@ -81,11 +81,11 @@
   },
   "ChatGPT / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/openai.list",
-    "input": 24,
-    "output": 24,
+    "input": 28,
+    "output": 28,
     "removed": 0,
     "protected": false,
-    "source_sha256": "8a4f1b16302f882117d3c106d2ac21f108acbd4714dd7373d403745c0f338aa8"
+    "source_sha256": "cefe16fb572e8f7f7c494f941f9aac2ba10488ff298a63ecdfcc8d1be63b0399"
   },
   "Claude / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list",
@@ -181,7 +181,7 @@
     "output": 247,
     "removed": 0,
     "protected": false,
-    "source_sha256": "1541354df3b6b11f0295063878c7d5dfd1be437a6d2635f9f366a20dba7bbec2"
+    "source_sha256": "bc426132455344330c977ff13922151e622d2e9fdbf73c5127a0d85f044d1090"
   },
   "Apple-CN / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/apple-cn.list",
@@ -197,7 +197,7 @@
     "output": 1671,
     "removed": 2,
     "protected": false,
-    "source_sha256": "3116cff11dff211633566a14dee9deceb9b0e8fb59bd8780cbe3a1d82d1727a4"
+    "source_sha256": "d6956f2ab76f1885a2f215b2e5f9a41b2f2c651a88288c583f4739e70d4f6188"
   },
   "Apple-Custome / Domain": {
     "source": "https://raw.githubusercontent.com/liandu2024/clash/main/list/Apple.list",
@@ -213,7 +213,7 @@
     "output": 758,
     "removed": 2,
     "protected": false,
-    "source_sha256": "6982f6926f7f061cb4e3fd3dbff6fe03a3bd39479b1a5ce6178e7ab52f8438a3"
+    "source_sha256": "52356ec302f23cd8df95a4282399187967f2847029faa3ee85b1588fc4000618"
   },
   "Crypto / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto.list",
@@ -233,11 +233,11 @@
   },
   "Bybit / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/bybit.list",
-    "input": 16,
-    "output": 15,
+    "input": 22,
+    "output": 21,
     "removed": 1,
     "protected": false,
-    "source_sha256": "8a5a2c4254d32c41c6abb4086f4b387d6eab75ee5403955a76de0091142e8a84"
+    "source_sha256": "1126b6d905b0287dfd73d00cfcf4eb61a86f5703f2d52dd9b1ca7fe309eec0c7"
   },
   "Binance / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/binance.list",
@@ -285,7 +285,7 @@
     "output": 224,
     "removed": 0,
     "protected": false,
-    "source_sha256": "507a784631a66f243ea68abb169addf88120959c3827ec0bac7f8dbfbc9e5608"
+    "source_sha256": "3d791b93bbc96a114bb0283d7723d47cf0751dd42a38e9bb966e0b923cce8ff4"
   },
   "HBO / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/hbo.list",
@@ -477,7 +477,7 @@
     "output": 1079,
     "removed": 0,
     "protected": false,
-    "source_sha256": "4dd68baa050a67944d906f72a5589adb37e061356c2cdf936f6adef868b12a4b"
+    "source_sha256": "be2f436562ad03c8b2315585b269a0328137a48cd84ec3e6cec93849d724cdef"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
