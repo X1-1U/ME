@@ -241,11 +241,11 @@
   },
   "Binance / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/binance.list",
-    "input": 45,
-    "output": 43,
+    "input": 46,
+    "output": 44,
     "removed": 2,
     "protected": false,
-    "source_sha256": "d38edc7d4e113cecf89688fd887ca632644d9d03aa0b436fe1232d987fe89b78"
+    "source_sha256": "9a20340088f762c4e4168d5eddde6d6038a27ec0ede76d5072e1d427f29f26a3"
   },
   "Twitch / Domain": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.list",
@@ -401,11 +401,11 @@
   },
   "Reddit / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/reddit.list",
-    "input": 12,
-    "output": 12,
+    "input": 13,
+    "output": 13,
     "removed": 0,
     "protected": false,
-    "source_sha256": "7422f011bc6264da88f67064198b8aa05d0bdf2a9ee0888e338d72e4a9f1ff64"
+    "source_sha256": "6ea68c7fa25559bf84299490f2445ebbabc5ed291495089a8a4911461e1b8413"
   },
   "Groq / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/groq.list",
@@ -449,11 +449,11 @@
   },
   "China / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/cn.list",
-    "input": 108733,
-    "output": 108249,
+    "input": 108671,
+    "output": 108187,
     "removed": 484,
     "protected": false,
-    "source_sha256": "6a5ef1c478f261ceb67ee75586ce904f35ff6940702b535c8d2d5b2aab998f0d"
+    "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2"
   },
   "China / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/cn.list",
@@ -473,11 +473,11 @@
   },
   "Google / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/google.list",
-    "input": 968,
-    "output": 968,
+    "input": 969,
+    "output": 969,
     "removed": 0,
     "protected": false,
-    "source_sha256": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368"
+    "source_sha256": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
