@@ -12,7 +12,7 @@ DOMAIN-SUFFIX,emby.yusen.cc.cd
 DOMAIN-SUFFIX,starryblu.com
 DOMAIN-SUFFIX,starryblu-public.oss-accelerate.aliyuncs.com
 DOMAIN-SUFFIX,h2static.wotransfer.com
-IP-CIDR,69.63.201.49,no-resolve
+IP-CIDR,69.63.201.49/32,no-resolve
 DOMAIN-SUFFIX,tagss.pro
 DOMAIN-SUFFIX,tagweb.vip
 DOMAIN-SUFFIX,tagxx.vip
