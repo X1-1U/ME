@@ -153,11 +153,11 @@
   },
   "Twitter / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/x.list",
-    "input": 29,
-    "output": 29,
+    "input": 30,
+    "output": 30,
     "removed": 0,
     "protected": false,
-    "source_sha256": "161154c7f8f80291fe03b342162901d4daa9495b2840cf249513eaad3b2a0bb3"
+    "source_sha256": "26b7f551efdc3cd8950421a503d8dbfaa7891e9f56b7653cb217328340bc5933"
   },
   "WhatsApp / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.list",
@@ -209,11 +209,11 @@
   },
   "Microsoft / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/microsoft.list",
-    "input": 713,
-    "output": 713,
+    "input": 714,
+    "output": 714,
     "removed": 0,
     "protected": false,
-    "source_sha256": "0c8778eff6cea2a7997bba0d27bcf327aaeecfb745644ec5a5d55746ff2f006f"
+    "source_sha256": "a120950e509ddf77ca1eef1d62cbd60957cf9970e0a39f2aa2199b92c51ed7ea"
   },
   "Crypto / Domain": {
     "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto.list",
@@ -257,11 +257,11 @@
   },
   "TikTok / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/tiktok.list",
-    "input": 40,
-    "output": 40,
+    "input": 44,
+    "output": 44,
     "removed": 0,
     "protected": false,
-    "source_sha256": "ec31533b1af61befaa7201b608cb9edefa74fe1ff11925d8a822868751ad6045"
+    "source_sha256": "aac1908f93f5790de63b8b145c895fbff9189aa6c34a89fc37e0ea988ecc010c"
   },
   "Netflix / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/netflix.list",
@@ -289,11 +289,11 @@
   },
   "HBO / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/hbo.list",
-    "input": 65,
-    "output": 65,
+    "input": 66,
+    "output": 66,
     "removed": 0,
     "protected": false,
-    "source_sha256": "bf90b8f092d14139ea1c30bf3a06118c4bd099e5f15c13e90e3e99ca1830923b"
+    "source_sha256": "88f634a2eebf3b988ddc5ee1db86e82dfb6b64fdc77c51d894ff4b90ad576e54"
   },
   "Spotify / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/spotify.list",
@@ -449,11 +449,11 @@
   },
   "China / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/cn.list",
-    "input": 108671,
-    "output": 108187,
+    "input": 108686,
+    "output": 108202,
     "removed": 484,
     "protected": false,
-    "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2"
+    "source_sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8"
   },
   "China / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/cn.list",
@@ -473,11 +473,11 @@
   },
   "Google / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/google.list",
-    "input": 983,
-    "output": 983,
+    "input": 984,
+    "output": 984,
     "removed": 0,
     "protected": false,
-    "source_sha256": "021147bf42111edd2b2b6b8c8b501475dde58de8c419dcf19874176b44ffa6f0"
+    "source_sha256": "fef44649a288122eb465133719baaba3d2c0c03b83b79e3a046f026c69d85bf2"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
