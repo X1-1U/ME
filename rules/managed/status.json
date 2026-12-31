@@ -457,11 +457,11 @@
   },
   "China / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/cn.list",
-    "input": 5404,
-    "output": 5404,
+    "input": 5407,
+    "output": 5407,
     "removed": 0,
     "protected": false,
-    "source_sha256": "0030f507355b702d4cde8e8cee42462630957e25a10c30ec6cafff6c76eaf754"
+    "source_sha256": "0da4645646afd7b115cf295eda5314290fa586ea27e970fe49531a0273885d96"
   },
   "Youtube / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/youtube.list",
@@ -473,19 +473,19 @@
   },
   "Google / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/google.list",
-    "input": 984,
-    "output": 984,
+    "input": 986,
+    "output": 986,
     "removed": 0,
     "protected": false,
-    "source_sha256": "fef44649a288122eb465133719baaba3d2c0c03b83b79e3a046f026c69d85bf2"
+    "source_sha256": "de20fff385c0abd6976f2fbb1732b720ab7c7c75e78a497768e66cc36ba9bab7"
   },
   "Google / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/google.list",
-    "input": 6698,
-    "output": 6698,
+    "input": 6733,
+    "output": 6733,
     "removed": 0,
     "protected": false,
-    "source_sha256": "997bcd93ac87dc99770063470db265b4315020f72d2cf4993497e656409c4839"
+    "source_sha256": "6aa276127f8a054534e78af923e0b7b2995d1cb9a1d777112e2f724f2597320e"
   },
   "BiliBili / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/bilibili.list",
