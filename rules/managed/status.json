@@ -449,11 +449,11 @@
   },
   "China / Domain": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geosite/cn.list",
-    "input": 108686,
-    "output": 108202,
+    "input": 108733,
+    "output": 108249,
     "removed": 484,
     "protected": false,
-    "source_sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8"
+    "source_sha256": "409a3c3fe197ad6ef2907c97685bc4afe20b1dbfae418a8317744af927a5134a"
   },
   "China / IP": {
     "source": "https://raw.githubusercontent.com/metacubex/meta-rules-dat/meta/geo/geoip/cn.list",
